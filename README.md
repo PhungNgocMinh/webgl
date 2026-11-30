@@ -2,6 +2,8 @@
 
 Static web page source for the **WebGL** showcase page (`phungngocminh.github.io/webgl`) of my personal website, built with HTML, CSS, Bootstrap 5, WebGL/Three.js, Prism.js, and Vanta.js.
 
+<img width="1260" height="700" alt="image" src="https://github.com/user-attachments/assets/6a1a7723-02b8-47e1-8c8e-627126a98728" />
+
 ## Overview
 An educational showcase page presenting third-party WebGL demos alongside their source code blocks for coursework reference. It combines Bootstrap layout and accordion components with an animated Vanta.NET background, custom CSS styling, and syntax-highlighted code previews.
 
